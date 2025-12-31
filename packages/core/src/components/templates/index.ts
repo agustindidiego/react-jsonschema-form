@@ -20,6 +20,9 @@ import OptionalDataControlsTemplate from './OptionalDataControlsTemplate';
 import TitleField from './TitleField';
 import UnsupportedField from './UnsupportedField';
 import WrapIfAdditionalTemplate from './WrapIfAdditionalTemplate';
+import TabsTemplate from './TabsTemplate';
+import TabHeaderTemplate from './TabHeaderTemplate';
+import TabContentTemplate from './TabContentTemplate';
 
 function templates<T = any, S extends StrictRJSFSchema = RJSFSchema, F extends FormContextType = any>(): TemplatesType<
   T,
@@ -47,6 +50,9 @@ function templates<T = any, S extends StrictRJSFSchema = RJSFSchema, F extends F
     TitleFieldTemplate: TitleField,
     UnsupportedFieldTemplate: UnsupportedField,
     WrapIfAdditionalTemplate,
+    TabsTemplate,
+    TabHeaderTemplate,
+    TabContentTemplate,
   };
 }
 

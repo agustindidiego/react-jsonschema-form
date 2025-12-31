@@ -4,6 +4,7 @@ import ArrayField from './ArrayField';
 import BooleanField from './BooleanField';
 import FallbackField from './FallbackField';
 import LayoutGridField from './LayoutGridField';
+import LayoutTabField from './LayoutTabField';
 import LayoutHeaderField from './LayoutHeaderField';
 import LayoutMultiSchemaField from './LayoutMultiSchemaField';
 import MultiSchemaField from './MultiSchemaField';
@@ -26,6 +27,7 @@ function fields<
     BooleanField,
     FallbackField,
     LayoutGridField,
+    LayoutTabField,
     LayoutHeaderField,
     LayoutMultiSchemaField,
     NumberField,
